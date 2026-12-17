@@ -47,7 +47,7 @@ nav .btn{min-height:40px;padding:0 16px}
 .hero{background:radial-gradient(120% 90% at 85% 10%,#5530d0 0%,var(--deep) 45%,var(--deep2) 100%);color:var(--on);padding-top:clamp(40px,6vw,80px);padding-bottom:0}
 .hero .wrap{display:grid;grid-template-columns:minmax(0,1.15fr) minmax(0,.85fr);gap:clamp(28px,5vw,72px);align-items:end}
 .hero .txt{padding-bottom:clamp(40px,6vw,88px)}
-.role{display:inline-block;color:var(--acc2);font-weight:500;font-size:16px;margin-bottom:18px}
+.role{display:inline-block;color:var(--on);background:#ffffff1f;border:1.5px solid var(--acc);border-radius:999px;padding:6px 16px;font-weight:600;font-size:16px;margin-bottom:20px}
 .hero h1{font-size:clamp(46px,7.5vw,92px);line-height:.98}
 .hero .sub{font-family:Oswald,sans-serif;font-weight:500;font-size:clamp(20px,2.4vw,28px);color:var(--acc);margin:14px 0 22px}
 .hero p{font-size:17px;max-width:56ch;color:#e4ddff;margin:0}
@@ -236,7 +236,7 @@ const stats=[["12+","Years in operations, delivery and content"],["20+","Writers
 document.getElementById('stats').innerHTML=stats.map(([n,t])=>`<div class="stat"><b>${n}</b><span>${t}</span></div>`).join('');
 
 const tick='<svg width="20" height="20" viewBox="0 0 20 20" aria-hidden="true"><circle cx="10" cy="10" r="10" fill="#c6f432"/><path d="M5.5 10.5l3 3 6-7" fill="none" stroke="#17122b" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"/></svg>';
-const best=["Turning brand goals into content plans and scripts","Running shoots and production schedules from start to finish","Leading multi-skill teams of employees and freelancers","Keeping clients informed, from briefs to performance reports"];
+const best=["Turning brand goals into content plans and scripts","Running shoots and production schedules from start to finish","Managing diverse creative teams of writers, editors, designers, producers and shoot crews, both employees and freelancers","Keeping clients informed, from briefs to performance reports","Handling budgeting, planning and coordination, and managing the company's P&amp;L"];
 document.getElementById('best').innerHTML=best.map(b=>`<li>${tick}<span>${b}</span></li>`).join('');
 
 const icons={
