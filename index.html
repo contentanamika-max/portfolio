@@ -4,7 +4,7 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>Anamika Verma portfolio</title>
-<meta name="claude:search" content="A one-page professional portfolio for a creative operations manager working in content, video production and client delivery. It has a deep violet hero with a portrait, large career figures, an about section, work samples grouped by capability with video links, a four-step delivery process and a contact band. Similar to a personal website or online resume.">
+<meta name="claude:search" content="A one-page professional portfolio for a creative operations manager working in content, video production and client delivery. It has a deep violet hero with a portrait, work samples grouped by capability with video links, large career figures, an about section, a four-step delivery process and a contact band. Similar to a personal website or online resume.">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link href="https://fonts.googleapis.com/css2?family=Oswald:wght@500;600&family=Inter:wght@400;500;600&display=swap" rel="stylesheet">
 <style>
@@ -65,6 +65,7 @@ nav .btn{min-height:40px;padding:0 16px}
 .brands b{font-family:Oswald,sans-serif;font-weight:500;font-size:22px;color:var(--on);white-space:nowrap}
 
 /* stats */
+.stats{border-top:1px solid var(--line)}
 .stats .wrap{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:0}
 .stat{padding:8px 24px;border-left:1px solid var(--line)}
 .stat:first-child{border-left:0;padding-left:0}
@@ -136,7 +137,7 @@ footer .wrap{display:flex;flex-wrap:wrap;gap:12px;justify-content:space-between}
   <div class="wrap">
     <a class="me" href="#top">Anamika Verma</a>
     <div class="links">
-      <a href="#about">About</a><a href="#work">Work</a><a href="#process">Process</a><a href="#contact">Contact</a>
+      <a href="#work">Work</a><a href="#about">About</a><a href="#process">Process</a><a href="#contact">Contact</a>
     </div>
     <a class="btn p" href="https://drive.google.com/file/d/1Bd73JBl5_u4O9EEfYiZh3g_gqdWbljnk/view?usp=sharing" target="_blank" rel="noopener">Resume</a>
   </div>
@@ -168,6 +169,14 @@ footer .wrap{display:flex;flex-wrap:wrap;gap:12px;justify-content:space-between}
   </div>
 </div>
 
+<section class="band" id="work">
+  <div class="wrap">
+    <h2>Selected work</h2>
+    <p class="lead">Videos I helped create for client channels, from planning and visual ideas to scripts and delivery. I'm happy to walk through any of them in more detail.</p>
+    <div class="caps" id="caps"></div>
+  </div>
+</section>
+
 <section class="stats band" aria-label="Career highlights">
   <div class="wrap" id="stats"></div>
 </section>
@@ -194,13 +203,6 @@ footer .wrap{display:flex;flex-wrap:wrap;gap:12px;justify-content:space-between}
   </div>
 </section>
 
-<section class="band" id="work">
-  <div class="wrap">
-    <h2>Selected work</h2>
-    <p class="lead">Videos I helped create for client channels, from planning and visual ideas to scripts and delivery. I'm happy to walk through any of them in more detail.</p>
-    <div class="caps" id="caps"></div>
-  </div>
-</section>
 
 <section class="process band" id="process">
   <div class="wrap">
