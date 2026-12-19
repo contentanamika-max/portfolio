@@ -3,8 +3,8 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<title>Anamika Verma portfolio</title>
-<meta name="claude:search" content="A one-page professional portfolio for a creative operations manager working in content, video production and client delivery. It has a deep violet hero with a portrait, work samples grouped by capability with video links, large career figures, an about section, a four-step delivery process and a contact band. Similar to a personal website or online resume.">
+<title>Anamika Verma | Portfolio</title>
+<meta name="claude:search" content="A one-page professional portfolio for a creative operations manager working in content, video production and client delivery. It has a deep violet hero with a portrait, work samples grouped by capability with video links, headline figures, an about section, a four-step delivery process and a contact band. Similar to a personal website or online resume.">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link href="https://fonts.googleapis.com/css2?family=Oswald:wght@500;600&family=Inter:wght@400;500;600&display=swap" rel="stylesheet">
 <style>
@@ -62,16 +62,22 @@ nav .btn{min-height:40px;padding:0 16px}
 .brands{background:var(--deep2);color:#d8d0ff;padding:22px max(5vw,16px)}
 .brands .wrap{display:flex;flex-wrap:wrap;align-items:center;gap:10px 34px}
 .brands span{font-size:14px;color:#bcb0ee}
-.brands b{font-family:Oswald,sans-serif;font-weight:500;font-size:22px;color:var(--on);white-space:nowrap}
+.bl{list-style:none;margin:0;padding:0;display:flex;flex-wrap:wrap;align-items:center;gap:6px 0}
+.bl li{font-family:Oswald,sans-serif;font-weight:500;font-size:22px;color:var(--on);white-space:nowrap}
+.bl li+li::before{content:"·";color:var(--acc);padding:0 14px}
+@media(max-width:600px){.bl{gap:6px 22px}.bl li+li::before{content:none}}
 
 /* stats */
-.stats{border-top:1px solid var(--line)}
+.stats{padding-bottom:0}
+.sr{position:absolute;width:1px;height:1px;overflow:hidden;clip:rect(0 0 0 0)}
 .stats .wrap{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:0}
 .stat{padding:8px 24px;border-left:1px solid var(--line)}
 .stat:first-child{border-left:0;padding-left:0}
-.stat b{display:block;font-family:Oswald,sans-serif;font-weight:600;font-size:clamp(48px,6vw,76px);line-height:1;color:var(--pop)}
+.stat b{display:block;font-family:Oswald,sans-serif;font-weight:600;font-size:clamp(36px,4.4vw,60px);line-height:1;color:var(--pop);white-space:nowrap}
+.stat b i{font-style:normal;font-size:.55em;vertical-align:.25em;margin:0 .15em}
 .stat span{display:block;margin-top:10px;color:var(--soft);font-size:15px;max-width:22ch}
-@media(max-width:760px){.stats .wrap{grid-template-columns:repeat(2,minmax(0,1fr));row-gap:32px}.stat:nth-child(3){border-left:0;padding-left:0}}
+@media(max-width:900px){.stats .wrap{grid-template-columns:repeat(2,minmax(0,1fr));row-gap:32px}.stat:nth-child(3){border-left:0;padding-left:0}}
+@media(max-width:480px){.stat{padding:8px 14px}.stat b{font-size:34px}.stat span{font-size:14px}}
 
 /* about */
 .about{background:var(--panel)}
@@ -93,13 +99,16 @@ nav .btn{min-height:40px;padding:0 16px}
 .cap .ico{width:52px;height:52px;border-radius:14px;background:var(--deep);display:grid;place-items:center;margin-bottom:18px}
 .cap p{color:var(--soft);margin:10px 0 20px}
 .vids{margin-top:auto;display:grid;gap:10px}
-.vid{display:flex;align-items:center;gap:14px;text-decoration:none;padding:10px 14px 10px 10px;border-radius:12px;background:var(--panel);min-height:56px;transition:transform .15s}
-.vid:hover{transform:translateX(3px)}
-.vid .play{flex:none;width:38px;height:38px;border-radius:50%;background:var(--acc);display:grid;place-items:center}
-.vid b{font-weight:600;display:block;font-size:15px}
-.vid small{color:var(--soft);font-size:13px}
-.vid .arr{margin-left:auto;color:var(--soft)}
+.vid{display:grid;grid-template-columns:120px minmax(0,1fr);gap:14px;align-items:start;text-decoration:none;padding:10px;border-radius:12px;background:var(--panel);transition:transform .15s}
+.vid:hover{transform:translateY(-2px)}
+.th{position:relative;display:grid;place-items:center;aspect-ratio:16/9;border-radius:8px;overflow:hidden;background:linear-gradient(135deg,#3a1c9c,#6a45e0)}
+.th img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover}
+.play{position:relative;width:36px;height:36px;border-radius:50%;background:var(--acc);display:grid;place-items:center;box-shadow:0 2px 8px #0005}
+.vt b{display:block;font-weight:600;font-size:15px;line-height:1.3}
+.vt span{display:block;font-size:14px;color:var(--soft);line-height:1.4;margin-top:3px}
+.vt small{display:block;font-size:13px;color:var(--pop);font-weight:600;margin-top:6px}
 @media(max-width:960px){.caps{grid-template-columns:minmax(0,1fr)}}
+@media(max-width:400px){.vid{grid-template-columns:96px minmax(0,1fr)}}
 @media(prefers-reduced-motion:reduce){.vid{transition:none}}
 
 /* process */
@@ -139,7 +148,7 @@ footer .wrap{display:flex;flex-wrap:wrap;gap:12px;justify-content:space-between}
     <div class="links">
       <a href="#work">Work</a><a href="#about">About</a><a href="#process">Process</a><a href="#contact">Contact</a>
     </div>
-    <a class="btn p" href="https://drive.google.com/file/d/1Bd73JBl5_u4O9EEfYiZh3g_gqdWbljnk/view?usp=sharing" target="_blank" rel="noopener">Resume</a>
+    <a class="btn p" href="Anamika-Verma-Resume.pdf" target="_blank" rel="noopener">Resume</a>
   </div>
 </nav>
 
@@ -165,21 +174,31 @@ footer .wrap{display:flex;flex-wrap:wrap;gap:12px;justify-content:space-between}
 <div class="brands">
   <div class="wrap">
     <span>Brands I've delivered for</span>
-    <b>Groww</b><b>Angel One</b><b>Niva Bupa</b><b>Bajaj Finserv</b><b>Filter Coffee</b>
+    <ul class="bl"><li>Groww</li><li>Angel One</li><li>Niva Bupa</li><li>Bajaj Finserv</li><li>Filter Coffee</li></ul>
   </div>
 </div>
+
+<section class="stats band" aria-label="Career highlights">
+  <div class="wrap">
+    <div class="stat"><b>7</b><span>YouTube channels run at once, up from 2</span></div>
+    <div class="stat"><b>9K<i aria-hidden="true">→</i><span class="sr"> to </span>34K</b><span>Subscribers on the Niva Bupa channel in 2 years (3.8x)</span></div>
+    <div class="stat"><b>210</b><span>Videos in a peak month: 60 long-form and 150 shorts</span></div>
+    <div class="stat"><b>20</b><span>People led: writers, editors, a designer and freelancers</span></div>
+  </div>
+</section>
 
 <section class="band" id="work">
   <div class="wrap">
     <h2>Selected work</h2>
     <p class="lead">Videos I helped create for client channels, from planning and visual ideas to scripts and delivery. I'm happy to walk through any of them in more detail.</p>
-    <div class="caps" id="caps"></div>
+    <div class="caps">
+<article class="cap"><div class="ico"><svg width="28" height="28" viewBox="0 0 28 28" fill="none" stroke="#c9b8ff" stroke-width="2" stroke-linejoin="round"><rect x="3" y="11" width="22" height="13" rx="2"/><path d="M3 11l20-6 1.5 4.5M8 9.5l3 3.5M14 7.7l3 3.6M20 6l2.5 3"/></svg></div><h3>End-to-end production management</h3><p>Planning, scheduling, crew and vendor coordination, shoot-day management, edit reviews and final delivery.</p><div class="vids"><a class="vid" href="https://www.youtube.com/@thisisbusinesshq" target="_blank" rel="noopener"><span class="th"><span class="play"><svg width="16" height="16" viewBox="0 0 14 14" aria-hidden="true"><path d="M3 1.5v11l9-5.5z" fill="#17122b"/></svg></span></span><span class="vt"><b>This Is Business (Filter Coffee)</b><span>Outdoor documentary shoots: I own the schedules, vendors, budgets and crews, then deliver the edits.</span><small>View channel on YouTube ↗</small></span></a><a class="vid" href="https://youtu.be/kpKiAjWlraE" target="_blank" rel="noopener"><span class="th"><img src="https://i.ytimg.com/vi/kpKiAjWlraE/hqdefault.jpg" alt="" loading="lazy" onerror="this.remove()"><span class="play"><svg width="16" height="16" viewBox="0 0 14 14" aria-hidden="true"><path d="M3 1.5v11l9-5.5z" fill="#17122b"/></svg></span></span><span class="vt"><b>Indoor production</b><span>I planned the shoot, coordinated the crew and editors, and managed delivery.</span><small>Watch on YouTube ↗</small></span></a></div></article>
+<article class="cap"><div class="ico"><svg width="28" height="28" viewBox="0 0 28 28" fill="none" stroke="#c9b8ff" stroke-width="2" stroke-linejoin="round"><rect x="3" y="4" width="9" height="8" rx="1.5"/><rect x="16" y="4" width="9" height="8" rx="1.5"/><rect x="3" y="16" width="9" height="8" rx="1.5"/><rect x="16" y="16" width="9" height="8" rx="1.5"/></svg></div><h3>Visual ideation</h3><p>Concepts, line-by-line visual treatments and storyboards that give editors and designers a clear direction.</p><div class="vids"><a class="vid" href="https://youtu.be/NjYxs3BcbI0" target="_blank" rel="noopener"><span class="th"><img src="https://i.ytimg.com/vi/NjYxs3BcbI0/hqdefault.jpg" alt="" loading="lazy" onerror="this.remove()"><span class="play"><svg width="16" height="16" viewBox="0 0 14 14" aria-hidden="true"><path d="M3 1.5v11l9-5.5z" fill="#17122b"/></svg></span></span><span class="vt"><b>Finance video</b><span>I created the concept and line-by-line visual treatment for the edit.</span><small>Watch on YouTube ↗</small></span></a><a class="vid" href="https://youtu.be/TEHRyCq8SqM" target="_blank" rel="noopener"><span class="th"><img src="https://i.ytimg.com/vi/TEHRyCq8SqM/hqdefault.jpg" alt="" loading="lazy" onerror="this.remove()"><span class="play"><svg width="16" height="16" viewBox="0 0 14 14" aria-hidden="true"><path d="M3 1.5v11l9-5.5z" fill="#17122b"/></svg></span></span><span class="vt"><b>Mythology video</b><span>I created the concept and line-by-line visual treatment for the edit.</span><small>Watch on YouTube ↗</small></span></a></div></article>
+<article class="cap"><div class="ico"><svg width="28" height="28" viewBox="0 0 28 28" fill="none" stroke="#c9b8ff" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M7 3h10l5 5v17H7z"/><path d="M17 3v5h5M11 14h8M11 18h8M11 22h5"/></svg></div><h3>Scriptwriting</h3><p>Scripts in Hindi and English for explainers, series and storytelling.</p><div class="vids"><a class="vid" href="https://youtu.be/EnKKDXzMo0s" target="_blank" rel="noopener"><span class="th"><img src="https://i.ytimg.com/vi/EnKKDXzMo0s/hqdefault.jpg" alt="" loading="lazy" onerror="this.remove()"><span class="play"><svg width="16" height="16" viewBox="0 0 14 14" aria-hidden="true"><path d="M3 1.5v11l9-5.5z" fill="#17122b"/></svg></span></span><span class="vt"><b>Finance video</b><span>I wrote the script.</span><small>Watch on YouTube ↗</small></span></a><a class="vid" href="https://youtu.be/AlD5-4qDzrA" target="_blank" rel="noopener"><span class="th"><img src="https://i.ytimg.com/vi/AlD5-4qDzrA/hqdefault.jpg" alt="" loading="lazy" onerror="this.remove()"><span class="play"><svg width="16" height="16" viewBox="0 0 14 14" aria-hidden="true"><path d="M3 1.5v11l9-5.5z" fill="#17122b"/></svg></span></span><span class="vt"><b>Insurance video</b><span>I wrote the script.</span><small>Watch on YouTube ↗</small></span></a><a class="vid" href="https://youtu.be/AusKWSV5mPM" target="_blank" rel="noopener"><span class="th"><img src="https://i.ytimg.com/vi/AusKWSV5mPM/hqdefault.jpg" alt="" loading="lazy" onerror="this.remove()"><span class="play"><svg width="16" height="16" viewBox="0 0 14 14" aria-hidden="true"><path d="M3 1.5v11l9-5.5z" fill="#17122b"/></svg></span></span><span class="vt"><b>Mythology video</b><span>I wrote the script.</span><small>Watch on YouTube ↗</small></span></a></div></article>
+    </div>
   </div>
 </section>
 
-<section class="stats band" aria-label="Career highlights">
-  <div class="wrap" id="stats"></div>
-</section>
 
 <section class="about band" id="about">
   <div class="wrap">
@@ -188,13 +207,19 @@ footer .wrap{display:flex;flex-wrap:wrap;gap:12px;justify-content:space-between}
       <p>I'm a creative operations and content professional based in Pune, with 12+ years across content, client service, project delivery, banking operations and team leadership.</p>
       <p>I began my career in investment banking operations, working on reconciliations, credit risk and regulatory reporting. It taught me accuracy, deadlines and clear reporting, habits I bring to creative work every day. Since then I've moved into content, managing YouTube channels and brand content from strategy and scripting through production, publishing and performance reporting.</p>
       <p>At Mango Creators, I work directly with the founder and coordinate writers, producers, editors, designers and shoot crews. I manage vendors and shoots, write scripts in Hindi and English, and build teams that deliver good work consistently.</p>
-      <ul class="best" id="best"></ul>
+      <ul class="best">
+        <li><svg width="20" height="20" viewBox="0 0 20 20" aria-hidden="true"><circle cx="10" cy="10" r="10" fill="#c6f432"/><path d="M5.5 10.5l3 3 6-7" fill="none" stroke="#17122b" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"/></svg><span>Turning brand goals into content plans and scripts</span></li>
+        <li><svg width="20" height="20" viewBox="0 0 20 20" aria-hidden="true"><circle cx="10" cy="10" r="10" fill="#c6f432"/><path d="M5.5 10.5l3 3 6-7" fill="none" stroke="#17122b" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"/></svg><span>Running shoots and production schedules from start to finish</span></li>
+        <li><svg width="20" height="20" viewBox="0 0 20 20" aria-hidden="true"><circle cx="10" cy="10" r="10" fill="#c6f432"/><path d="M5.5 10.5l3 3 6-7" fill="none" stroke="#17122b" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"/></svg><span>Managing diverse creative teams of writers, editors, designers, producers and shoot crews, both employees and freelancers</span></li>
+        <li><svg width="20" height="20" viewBox="0 0 20 20" aria-hidden="true"><circle cx="10" cy="10" r="10" fill="#c6f432"/><path d="M5.5 10.5l3 3 6-7" fill="none" stroke="#17122b" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"/></svg><span>Keeping clients informed, from briefs to performance reports</span></li>
+        <li><svg width="20" height="20" viewBox="0 0 20 20" aria-hidden="true"><circle cx="10" cy="10" r="10" fill="#c6f432"/><path d="M5.5 10.5l3 3 6-7" fill="none" stroke="#17122b" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"/></svg><span>Handling budgeting, planning and coordination, and managing the company's P&amp;L</span></li>
+      </ul>
     </div>
     <aside class="facts">
       <h3>Quick facts</h3>
       <dl>
         <div><dt>Based in</dt><dd>Pune, India · open to relocation</dd></div>
-        <div><dt>Languages</dt><dd>Hindi (native), English (fluent), Marathi and Bengali (beginner)</dd></div>
+        <div><dt>Languages</dt><dd>Hindi (native), English (fluent), Marathi (beginner), Bengali (beginner)</dd></div>
         <div><dt>Certifications</dt><dd>Certified Corporate Trainer and Facilitator · PMP in progress</dd></div>
         <div><dt>Currently</dt><dd>Mango Creators</dd></div>
         <div><dt>Outside work</dt><dd>Writer and wildlife photographer</dd></div>
@@ -208,7 +233,12 @@ footer .wrap{display:flex;flex-wrap:wrap;gap:12px;justify-content:space-between}
   <div class="wrap">
     <h2>How I keep projects moving</h2>
     <p class="lead">A simple process that keeps ideas, teams and deadlines moving together, even when things get busy.</p>
-    <ol class="steps" id="steps"></ol>
+    <ol class="steps">
+      <li><h3>Understand the brief</h3><p>Start from the client's goals, brand guidelines and compliance rules.</p></li>
+      <li><h3>Plan</h3><p>Build the SOP, content calendar and shoot schedule, with an owner for every video.</p></li>
+      <li><h3>Produce</h3><p>Run shoots and edits with vendors, crew, writers and editors.</p></li>
+      <li><h3>Review and deliver</h3><p>Get client approvals, deliver on time and report on analytics.</p></li>
+    </ol>
   </div>
 </section>
 
@@ -218,7 +248,7 @@ footer .wrap{display:flex;flex-wrap:wrap;gap:12px;justify-content:space-between}
       <h2>Let's work together</h2>
       <p class="lead">I'm open to roles in creative and production operations, content leadership and client delivery. If you'd like to talk about my work, send me a message.</p>
       <div class="cta">
-        <a class="btn p" href="https://drive.google.com/file/d/1Bd73JBl5_u4O9EEfYiZh3g_gqdWbljnk/view?usp=sharing" target="_blank" rel="noopener">View resume</a>
+        <a class="btn p" href="Anamika-Verma-Resume.pdf" target="_blank" rel="noopener">View resume</a>
         <a class="btn g" href="https://www.linkedin.com/in/connectanamika/" target="_blank" rel="noopener">Connect on LinkedIn</a>
       </div>
     </div>
@@ -234,27 +264,6 @@ footer .wrap{display:flex;flex-wrap:wrap;gap:12px;justify-content:space-between}
 
 <script>
 {
-const stats=[["12+","Years in operations, delivery and content"],["20+","Writers, creators, producers and editors led"],["4","Channel languages: Hindi, English, Marathi, Bengali"],["7","YouTube channels across 4 segments"]];
-document.getElementById('stats').innerHTML=stats.map(([n,t])=>`<div class="stat"><b>${n}</b><span>${t}</span></div>`).join('');
-
-const tick='<svg width="20" height="20" viewBox="0 0 20 20" aria-hidden="true"><circle cx="10" cy="10" r="10" fill="#c6f432"/><path d="M5.5 10.5l3 3 6-7" fill="none" stroke="#17122b" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"/></svg>';
-const best=["Turning brand goals into content plans and scripts","Running shoots and production schedules from start to finish","Managing diverse creative teams of writers, editors, designers, producers and shoot crews, both employees and freelancers","Keeping clients informed, from briefs to performance reports","Handling budgeting, planning and coordination, and managing the company's P&amp;L"];
-document.getElementById('best').innerHTML=best.map(b=>`<li>${tick}<span>${b}</span></li>`).join('');
-
-const icons={
- prod:'<svg width="28" height="28" viewBox="0 0 28 28" fill="none" stroke="#c9b8ff" stroke-width="2" stroke-linejoin="round"><rect x="3" y="11" width="22" height="13" rx="2"/><path d="M3 11l20-6 1.5 4.5M8 9.5l3 3.5M14 7.7l3 3.6M20 6l2.5 3"/></svg>',
- vis:'<svg width="28" height="28" viewBox="0 0 28 28" fill="none" stroke="#c9b8ff" stroke-width="2" stroke-linejoin="round"><rect x="3" y="4" width="9" height="8" rx="1.5"/><rect x="16" y="4" width="9" height="8" rx="1.5"/><rect x="3" y="16" width="9" height="8" rx="1.5"/><rect x="16" y="16" width="9" height="8" rx="1.5"/></svg>',
- scr:'<svg width="28" height="28" viewBox="0 0 28 28" fill="none" stroke="#c9b8ff" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M7 3h10l5 5v17H7z"/><path d="M17 3v5h5M11 14h8M11 18h8M11 22h5"/></svg>'};
-const caps=[
- {i:'prod',t:'End-to-end production',d:'Planning, scheduling, crew and vendor coordination, shoot-day management, edit reviews and final delivery.',v:[["Outdoor production","YouTube channel","https://www.youtube.com/@thisisbusinesshq"],["Indoor production","Video","https://youtu.be/kpKiAjWlraE"]]},
- {i:'vis',t:'Visual ideation',d:'Concepts, line-by-line visual treatments and storyboards that give editors and designers a clear direction.',v:[["Finance","Video","https://youtu.be/NjYxs3BcbI0"],["Mythology","Video","https://youtu.be/TEHRyCq8SqM"]]},
- {i:'scr',t:'Scripting',d:'Scripts in Hindi and English for explainers, series and storytelling.',v:[["Finance","Video","https://youtu.be/EnKKDXzMo0s"],["Insurance","Video","https://youtu.be/AlD5-4qDzrA"],["Mythology","Video","https://youtu.be/AusKWSV5mPM"]]}];
-const play='<svg width="14" height="14" viewBox="0 0 14 14" aria-hidden="true"><path d="M3 1.5v11l9-5.5z" fill="#17122b"/></svg>';
-document.getElementById('caps').innerHTML=caps.map(c=>`<article class="cap"><div class="ico">${icons[c.i]}</div><h3>${c.t}</h3><p>${c.d}</p><div class="vids">${c.v.map(([n,k,u])=>`<a class="vid" href="${u}" target="_blank" rel="noopener"><span class="play">${play}</span><span><b>${n}</b><small>${k} · YouTube</small></span><span class="arr" aria-hidden="true">↗</span></a>`).join('')}</div></article>`).join('');
-
-const steps=[["Clear briefs and timelines","Every project starts with a defined scope, owners and deadlines, so the team knows what's expected."],["Smooth coordination","I keep writers, editors, designers, shoot crews and vendors aligned from the first idea to the final cut."],["Quality checks, one feedback loop","Feedback is collected in one place and reviewed before anything reaches the client."],["On-time delivery, regular updates","I flag risks early, handle escalations and share status and performance updates with clients."]];
-document.getElementById('steps').innerHTML=steps.map(([h,p])=>`<li><h3>${h}</h3><p>${p}</p></li>`).join('');
-
 const btn=document.getElementById('copy');
 btn.addEventListener('click',async()=>{try{await navigator.clipboard.writeText('verma.anamika16@gmail.com');btn.textContent='Copied'}catch(e){btn.textContent='Select the address to copy'}setTimeout(()=>btn.textContent='Copy',2200)});
 }
